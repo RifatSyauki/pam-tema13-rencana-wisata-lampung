@@ -19,6 +19,21 @@ Proyek kelompok Kotlin Multiplatform yang dibuat menggunakan template Compose Mu
 
 Kode antarmuka bersama berada di `shared/src/commonMain`, dengan implementasi platform di source set masing-masing.
 
+## Pertemuan 2 — model dan sumber data palsu
+
+Model utama `RencanaWisata` dan `DestinasiWisata` serta sealed class `StatusRencana` berada di `shared/src/commonMain/.../model/RencanaWisata.kt`. `SumberRencanaWisataPalsu` memberi jeda saat mengambil data dan mengirim perubahan status melalui `Flow`.
+
+Demo konsol dapat dijalankan dari direktori proyek dengan `./gradlew :desktopApp:runMinggu2Demo`. Contoh keluaran:
+
+```text
+Rencana wisata (3 data)
+Status berubah: Direncanakan
+Status berubah: Berlangsung
+Status berubah: Selesai
+```
+
+Kontribusi minggu ini (usulan, konfirmasi kelompok): M. Rif'at Syauki — model dan sumber data; Syuhada Rantisi — tema/UI; Akhdan Arif Prayoga — data destinasi; Muhammad Refah Alfarabi — demo dan dokumentasi.
+
 ## Pengujian
 
 - Desktop: `./gradlew :shared:jvmTest`

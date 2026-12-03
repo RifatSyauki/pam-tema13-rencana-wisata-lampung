@@ -19,6 +19,13 @@ compose.desktop {
     application {
         mainClass = "org.pam_tema13_rencana_wisata_lampung.project.MainKt"
 
+        tasks.register<JavaExec>("runMinggu2Demo") {
+            group = "application"
+            description = "Menjalankan demo sumber data minggu 2 di konsol."
+            classpath = sourceSets.main.get().runtimeClasspath
+            mainClass.set("org.pam_tema13_rencana_wisata_lampung.project.DemoMinggu2Kt")
+        }
+
         nativeDistributions {
             targetFormats(TargetFormat.Dmg, TargetFormat.Msi, TargetFormat.Deb)
             packageName = "org.pam_tema13_rencana_wisata_lampung.project"
